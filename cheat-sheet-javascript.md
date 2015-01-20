@@ -8,20 +8,20 @@
     `alert(div);`
 `</script>`
 
-`.getElementsByTagName()` Cette méthode permet de récupérer, sous la forme d'un tableau, tous les éléments de la famille
-`.getAttribute()` : récupérer un attribut.
-`.setAttribute()` : éditer un attribut
-`.innerHTML()` ou `textContent()` : innerHTML permet de récupérer le code HTML enfant d'un élément sous forme de texte. innerText() récupère tout sauf les balises.
-`.querySelector()` :
-`.querySelectorAll()` :
-, `.querySelector()` ou `.querySelectorAll()`
-`.parseInt` convertir la chaîne de caractères en nombre
-`.shift()` retire le premier élément d'un tableau
-`.pop()` retire le dernier élément d'un tableau
-`.split()` va couper la chaîne de caractères à chaque fois qu'elle va rencontrer une espace
-`.join()` inverse de split
-`.length` compte la longeur d'un caine de caractère "sqdsqd".length;
-`.prompt` renvoie une alert avec un champs pour saisir et récupéré une information.
+`.getElementsByTagName()` Cette méthode permet de récupérer, sous la forme d'un tableau, tous les éléments de la famille<br/>
+`.getAttribute()` : récupérer un attribut<br/>
+`.setAttribute()` : éditer un attribut<br/>
+`.innerHTML()` ou `textContent()` : innerHTML permet de récupérer le code HTML enfant d'un élément sous forme de texte. innerText() récupère tout sauf les balises.<br/>
+`.querySelector()` :<br/>
+`.querySelectorAll()` :<br/>
+, `.querySelector()` ou `.querySelectorAll()`<br/>
+`.parseInt` convertir la chaîne de caractères en nombre<br/>
+`.shift()` retire le premier élément d'un tableau<br/>
+`.pop()` retire le dernier élément d'un tableau<br/>
+`.split()` va couper la chaîne de caractères à chaque fois qu'elle va rencontrer une espace<br/>
+`.join()` inverse de split<br/>
+`.length` compte la longeur d'un caine de caractère "sqdsqd".length;<br/>
+`.prompt` renvoie une alert avec un champs pour saisir et récupéré une information.<br/>
 confirm("Je vais bien");
 prompt("Allez-vous bien ?");
 
