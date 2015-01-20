@@ -1,0 +1,80 @@
+`.getElementById()`Cette méthode permet d'accéder à un élément en connaissant son ID qui est simplement l'attribut id de l'élément 
+
+`<div id="myDiv"> `
+    `<p>Un peu de texte <a>et un lien</a></p>`
+`</div>`
+`<script>`
+    `var div = document.getElementById('myDiv');`
+    `alert(div);`
+`</script>`
+
+.getElementsByTagName(): Cette méthode permet de récupérer, sous la forme d'un tableau, tous les éléments de la famille
+.getAttribute() : récupérer un attribut.
+.setAttribute() : éditer un attribut
+.innerHTML() ou textContent() : innerHTML permet de récupérer le code HTML enfant d'un élément sous forme de texte. innerText() récupère tout sauf les balises.
+.querySelector() :
+querySelectorAll() :
+, querySelector() ou querySelectorAll()
+.parseInt; -> convertir la chaîne de caractères en nombre
+.shift(); -> retire le premier élément d'un tableau
+.pop(); -> retire le dernier élément d'un tableau
+.split(); -> va couper la chaîne de caractères à chaque fois qu'elle va rencontrer une espace
+.join();-> inverse de split
+.length; -> compte la longeur d'un caine de caractère "sqdsqd".length;
+.prompt; -> renvoie une alert avec un champs pour saisir et récupéré une information.
+confirm("Je vais bien");
+prompt("Allez-vous bien ?");
+
+    Les chaînes de caractères (e.g. "Les chiens aboient !")
+    Les nombres (e.g. 4, 10)
+    Les booléens (e.g. false, 5 > 4)
+
+    === égal à
+    !== Différent de
+
+Modulos : Quand % est placé entre deux nombre, l'ordinateur va diviser le premier nombre par le second et retourner le reste de cette division.Donc si nous faisons 23 % 10, nous divisons 23 par 10, ce qui fait 2 et un reste de 3. Donc 23 % 10 vaut 3.
+
+Plus d'exemples :
+17 % 5 vaut 2
+13 % 7 vaut 6
+
+.subtring();
+
+1. Les trois premières lettres de "Batman"
+"Batman".substring(0,3);
+
+2. Les lettres 4 à 6 de "portable"
+"portable".substring(3,6);
+
+console.log("Hamburgers".substring(3,10)); -> burgers
+
+variable :
+
+var monNom = "Landry";     
+console.log(monNom);
+
+var test = "test"; et test = "test"; ne se comporte pas pareil. Dans un if/else le test = "test"; est correctement pris en compte mais pas l'inverse;
+
+opérateur logique :
+
+&& ET
+
+true && true;    // => true
+true && false;   // => false
+false && true;   // => false
+false && false;  // => false
+
+|| OU
+
+true || true;     // => true
+true || false;    // => true
+false || true;    // => true
+false || false;   // => false
+
+NON
+
+
+
+!true; // => false
+ !false; // => true 
+
