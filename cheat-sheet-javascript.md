@@ -2,7 +2,7 @@
 
 `childNodes` retourne un tableau contenant la liste des enfants d'un élément
 
-`nodeValue` et `data` permet de récupérer le contenu d'un noeud textuel.
+`nodeValue` et `data` permet de récupérer le contenu d'un noeud textuel. Ne s'applique que sur des noeuds textuels. ex: <p>test test test </p> test est un noued textuel.
 
 `nodeName` Renvoie le nom du nœud courant dans une chaîne
 
