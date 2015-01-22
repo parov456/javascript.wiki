@@ -1,13 +1,30 @@
+**Ajouter des éléments HTML :**
+
+`document.getElementById` -> selectionne un élément par son id
+`document.createElement` -> créer un noeud textuel
+`document.createTextNode` -> ajouter une chaine de caractère à un élément HTML créer
+
+`appendChild` -> insère ajoute un élément en tant que dernier enfant de l'éléméent ciblé ex :  `document.getElementById('myP').appendChild(newLink);`
+
 `nextSibling` et `previousSibling` sont deux propriétés qui permettent d'accéder respectivement au nœud suivant et au nœud précédent.
 
 `childNodes` retourne un tableau contenant la liste des enfants d'un élément
 
-`nodeValue` et `data` permet de récupérer le contenu d'un noeud textuel. Ne s'applique que sur des noeuds textuels. ex: <p>test test test </p> test est un noued textuel.
+`nodeValue` ou `data` permet de récupérer le contenu d'un noeud textuel. Ne s'applique que sur des noeuds textuels. ex: <p>test test test </p> test est un noued textuel.
 
 `nodeName` Renvoie le nom du nœud courant dans une chaîne
 
+**Retournent des éléments HTML mais prennent en compte les noeuds textuels :**
+
 `lastChild` permet d'accèder au premier élément d'un noeud.
 `firstChild` permet d'accèder au premier élément d'un noeud.
+
+**Retournent que des éléments HTML et permettent d'ignorer les nœuds textuels (espace...) :**
+
+`firstElementChild`
+`lastElementChild`
+`nextElementSibling`
+`previousElementSibling`
 
 exemple : `<div>` `<p id="myP">Un peu de texte, <a>un lien</a> et <strong>une portion en emphase</strong></p>` `</div>`->alert(paragraph.firstChild()); renvoie le a.
 
