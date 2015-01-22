@@ -6,6 +6,8 @@
 
 `appendChild` -> insère ajoute un élément en tant que dernier enfant de l'éléméent ciblé ex :  `document.getElementById('myP').appendChild(newLink);`
 
+**Cibler/se déplacer dans de noeuds textuel, éléments HTML**
+
 `nextSibling` et `previousSibling` sont deux propriétés qui permettent d'accéder respectivement au nœud suivant et au nœud précédent.
 
 `childNodes` retourne un tableau contenant la liste des enfants d'un élément
