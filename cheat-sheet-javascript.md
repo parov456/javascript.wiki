@@ -1,5 +1,8 @@
 a voir dans http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/manipuler-le-code-html-partie-2-2
 
+`insertBefore()` permet d'insérer un élément avant un autre. Elle reçoit deux paramètres : le premier est l'élément à insérer, tandis que le deuxième est l'élément avant lequel l'élément va être inséré. 
+Exemple : `paragraph.insertBefore(emphasis, paragraph.lastChild);`
+
 `replaceChild()` -> remplace des élément HTML
 
 `.cloneNode()` requiert 2 paramètre boolénan: `true `ou `false`. 
@@ -26,8 +29,18 @@ a voir dans http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javas
 
 **Retournent des éléments HTML mais prennent en compte les noeuds textuels :**
 
-`lastChild` permet d'accèder au premier élément d'un noeud.
+`lastChild` permet d'accèder au dernier élément d'un noeud.
+exemple lastChild : 
+`var paragraph    = document.getElementById('myP');`
+`var lastChild = paragraph.lastChild;`
+`alert(lastChild.firstChild.data);`
+
 `firstChild` permet d'accèder au premier élément d'un noeud.
+
+exemple firstChild : 
+`var paragraph = document.getElementById('myP');`
+`var first = paragraph.firstChild;`
+`alert(first.nodeValue);`
 
 **Retournent que des éléments HTML et permettent d'ignorer les nœuds textuels (espace...) :**
 
