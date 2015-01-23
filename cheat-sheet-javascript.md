@@ -1,3 +1,11 @@
+a voir dans http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/manipuler-le-code-html-partie-2-2
+
+`replaceChild()` -> remplace des élément HTML
+
+`.cloneNode()` requiert 2 paramètre boolénan: `true `ou `false`. 
+`true`:  si vous désirez cloner le nœud AVEC ses enfants et ses différents attributs.
+`false`:  si vous désirez cloner le nœud SANS ses enfants et ses différents attributs.
+
 **Ajouter des éléments HTML :**
 
 `document.getElementById` -> selectionne un élément par son id
