@@ -1,3 +1,7 @@
+**Cloner éléments HTML**
+
+**Ajouter element HTML**
+
 <body>
     <div>
         <p id="myP">Un peu de texte <a>et un lien</a></p>
