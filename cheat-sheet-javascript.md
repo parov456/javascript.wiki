@@ -68,6 +68,7 @@ exemple : `<div>` `<p id="myP">Un peu de texte, <a>un lien</a> et <strong>une po
 `</script>`
 
 `.getElementsByTagName()` Cette méthode permet de récupérer, sous la forme d'un tableau, tous les éléments de la famille<br/>
+`.htmlFor` -> ajouter un attribut for
 `.getAttribute()` : récupérer un attribut<br/>
 `.setAttribute()` : éditer un attribut<br/>
 exemple :  
