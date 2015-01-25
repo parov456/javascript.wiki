@@ -7,4 +7,4 @@ exemple :
 `input.id   = 'inputUpload';`
 `input.name = input.id;`
 
--Liens et javascript : <a href="javascript: alert('Vous avez cliqué !');">Cliquez-moi !</a> !!INTERDIT!!
+-Liens et javascript : `<a href="javascript: alert('Vous avez cliqué !');">Cliquez-moi !</a>` !!INTERDIT!!
