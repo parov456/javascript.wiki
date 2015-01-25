@@ -2,6 +2,18 @@
 
 a voir dans http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/manipuler-le-code-html-partie-2-2
 
+`.insertAfter()` -> cette fonction n'existe pas on la créer depuis une fonction : 
+
+`function insertAfter(newElement, afterElement) {
+    var parent = afterElement.parentNode;`
+	
+    `if (parent.lastChild === afterElement) { // Si le dernier élément est le même que l'élément après lequel on veut insérer, il suffit de faire appendChild()
+        parent.appendChild(newElement);
+    } else { // Dans le cas contraire, on fait un insertBefore() sur l'élément suivant
+        parent.insertBefore(newElement, afterElement.nextSibling);
+    }
+}`
+
 `insertBefore()` permet d'insérer un élément avant un autre. Elle reçoit deux paramètres : le premier est l'élément à insérer, tandis que le deuxième est l'élément avant lequel l'élément va être inséré. 
 Exemple : `paragraph.insertBefore(emphasis, paragraph.lastChild);`
 
