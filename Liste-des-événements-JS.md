@@ -67,3 +67,12 @@ Changer la valeur d'un élément spécifique aux formulaires (input, checkbox, e
 	
 
 Sélectionner le contenu d'un champ de texte (input, textarea, etc.)
+
+**Evènement Formulaire**
+submit
+	
+
+Envoyer le formulaire
+
+`reset	`
+Réinitialiser le formulaire
