@@ -70,6 +70,10 @@ exemple : `<div>` `<p id="myP">Un peu de texte, <a>un lien</a> et <strong>une po
 `.getElementsByTagName()` Cette méthode permet de récupérer, sous la forme d'un tableau, tous les éléments de la famille<br/>
 `.getAttribute()` : récupérer un attribut<br/>
 `.setAttribute()` : éditer un attribut<br/>
+exemple :  
+`var div = document.createElement('div');`
+`div.setAttribute('text-align', 'center'); et non div.style = 'text-align:center';`
+
 `.innerHTML()` ou `textContent()` : innerHTML permet de récupérer le code HTML enfant d'un élément sous forme de texte. innerText() récupère tout sauf les balises.<br/>
 `.querySelector()` :<br/>
 `.querySelectorAll()` :<br/>
