@@ -1,72 +1,30 @@
-`click`
-	
+`click`	Cliquer (appuyer puis relâcher) sur l'élément
 
-Cliquer (appuyer puis relâcher) sur l'élément
+`dblclick`Double-cliquer sur l'élément
 
-`dblclick`
-	
+`mouseover`Faire entrer le curseur sur l'élément
 
-Double-cliquer sur l'élément
+`mouseout`Faire sortir le curseur de l'élément
 
-`mouseover`
-	
+`mousedown`Appuyer (sans relâcher) sur le bouton gauche de la souris sur l'élément
 
-Faire entrer le curseur sur l'élément
+`mouseup`Relâcher le bouton gauche de la souris sur l'élément
 
-`mouseout`
-	
+`mousemove`Faire déplacer le curseur sur l'élément
 
-Faire sortir le curseur de l'élément
+`keydown`Appuyer (sans relâcher) sur une touche de clavier sur l'élément
 
-`mousedown`
-	
+`keyup`Relâcher une touche de clavier sur l'élément
 
-Appuyer (sans relâcher) sur le bouton gauche de la souris sur l'élément
+`keypress`Frapper (appuyer puis relâcher) une touche de clavier sur l'élément
 
-`mouseup`
-	
+`focus`« Cibler » l'élément
 
-Relâcher le bouton gauche de la souris sur l'élément
+`blur`Annuler le « ciblage » de l'élément
 
-`mousemove`
-	
+`change`Changer la valeur d'un élément spécifique aux formulaires (input, checkbox, etc.)
 
-Faire déplacer le curseur sur l'élément
-
-`keydown`
-	
-
-Appuyer (sans relâcher) sur une touche de clavier sur l'élément
-
-`keyup`
-	
-
-Relâcher une touche de clavier sur l'élément
-
-`keypress`
-	
-
-Frapper (appuyer puis relâcher) une touche de clavier sur l'élément
-
-`focus`
-	
-
-« Cibler » l'élément
-
-`blur`
-	
-
-Annuler le « ciblage » de l'élément
-
-`change`
-	
-
-Changer la valeur d'un élément spécifique aux formulaires (input, checkbox, etc.)
-
-`select`
-	
-
-Sélectionner le contenu d'un champ de texte (input, textarea, etc.)
+`select`Sélectionner le contenu d'un champ de texte (input, textarea, etc.)
 
 **Evènement Formulaire**
 submit
