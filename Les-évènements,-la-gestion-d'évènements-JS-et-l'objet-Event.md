@@ -19,3 +19,11 @@ listener
     l'objet qui recevra une notification lorsqu'un évènement du type spécifié se produit. Il doit s'agir d'un objet implémentant l'interface EventListener interface, ou simplement une fonction JavaScript.
 useCapture 
      Sachez simplement que l'on utilise généralement la valeur false pour ce paramètre. 
+
+**L'objet Event**
+
+Cet objet est bien particulier dans le sens où il n'est accessible que lorsqu'un événement est déclenché
+
+`element.addEventListener('click', function(e) {
+alert(e.type);
+}, false);`
