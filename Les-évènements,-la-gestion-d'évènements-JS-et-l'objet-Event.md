@@ -1,4 +1,4 @@
-`target`-> Il s'agit de la cible de l'événement. C'est le nœud de l'arbre DOM concerné par le changement d'état associé à l'événement. Dans le cas d'un événement de souris par exemple, c'est l'élément le plus profond de l'arbre au-dessus duquel se trouve la souris.
+`target`-> Il s'agit de la cible de l'événement. C'est le nœud de l'arbre DOM concerné par le changement d'état associé à l'événement. Dans le cas d'un événement de souris par exemple, c'est l'élément le plus profond de l'arbre au-dessus duquel se trouve la souris.  Celle-ci permet de récupérer une référence vers l'élément dont l'événement a été déclenché (**exactement comme le this pour les événements sans le DOM ou avec DOM-0**)
 
 `.remoteEventListener()` -> supprimer des évènements
 
