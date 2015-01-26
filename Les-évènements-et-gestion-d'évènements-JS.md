@@ -1,3 +1,7 @@
+`.remoteEventListener()` -> supprimer des évènements
+
+`.addEventListener()` -> ajoute un evènement. `element.addEventListener(type, listener, boolean(en général false));`
+
 `<span onclick="alert('Voici le contenu de l\'élément que vous avez cliqué :\n\n' + this.innerHTML);">Cliquez-moi !</span>`
 
 **element.addEventListener**
