@@ -29,3 +29,4 @@ alert(e.type); //Ceci affiche le type de l'événement (click, mouseover, etc.)
 }, false);`
 
 L'argument « e » va récupérer une référence vers l'objet « Event »
+Il est important de préciser que l'objet Event peut se récupérer dans un argument autre que e
