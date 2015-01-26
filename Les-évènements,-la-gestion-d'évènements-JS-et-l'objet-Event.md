@@ -25,5 +25,7 @@ useCapture
 Cet objet est bien particulier dans le sens où il n'est accessible que lorsqu'un événement est déclenché
 
 `element.addEventListener('click', function(e) {
-alert(e.type);
+alert(e.type); //Ceci affiche le type de l'événement (click, mouseover, etc.)
 }, false);`
+
+L'argument « e » va récupérer une référence vers l'objet « Event »
