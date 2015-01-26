@@ -8,3 +8,18 @@ exemple :
 `input.name = input.id;`
 
 -Liens et javascript : `<a href="javascript: alert('Vous avez cliqué !');">Cliquez-moi !</a>` !!INTERDIT!!
+
+**Ecriture des fonctions :** 
+
+`var element = document.getElementById('test');
+element.addEventListener('click', function(){
+alert ('test');
+}, false);`
+
+peut s'écrire aussi
+
+`var myFunction = function(){
+alert('test');
+};
+element.addEventListener('click', myFunction, false);
+`
