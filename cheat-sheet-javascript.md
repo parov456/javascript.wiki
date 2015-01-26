@@ -1,7 +1,3 @@
-23/01/2015 TP 3 objet dans tableau A FAIRE
-
-a voir dans http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/manipuler-le-code-html-partie-2-2
-
 `.insertAfter()` -> cette fonction n'existe pas on la créer depuis une fonction : 
 
 `function insertAfter(newElement, afterElement) {
