@@ -1,1 +1,1 @@
-http://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-formulaires-1
+`.value()` -> récupére la valeur des champs
