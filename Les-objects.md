@@ -31,4 +31,14 @@ Les objets sont simplement des collections d'informations (clefs et valeurs) ent
 `myObj['clef2'] = valeur;`
 
 
+function Person(age, sex, work){
+  this.age = age;
+  this.sex  =sex;
+  this.work = work;
+}
+
+var seb = new Person (23, 'masculin', 'javascript');
+
+alert(seb.age);
+
 
