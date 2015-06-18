@@ -24,3 +24,27 @@ carre.calcAire = function(){
 
 var p = carre.calcPerimetre();
 var a = carre.calcAire();
+
+
+// Notre constructeur de Personne
+
+function Personne(nom, age){
+    this.nom = nom;
+    this.age = age;
+}
+
+
+// Maintenant, nous pouvons créer un tableau de personnes
+
+var famille = new Array();
+famille[0] = new Personne ("alice", 30);
+famille[1] = new Personne ("bob", 42);
+famille[2] = new Personne ("michelle", 8);
+famille[3] = new Personne ("timmy", 6);
+
+
+// Parcourez votre nouveau tableau
+
+for(var i = 0; i < famille.length; i++){
+    console.log(famille[i].nom);
+}
