@@ -48,3 +48,5 @@ famille[3] = new Personne ("timmy", 6);
 for(var i = 0; i < famille.length; i++){
     console.log(famille[i].nom);
 }
+
+Voir dernière section codeacademy les objects1 30/33
